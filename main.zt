@@ -1,1 +1,3 @@
-say("سلام دنیا")
+name = input
+
+say(name)

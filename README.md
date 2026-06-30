@@ -1,63 +1,142 @@
 # ZERO TASK 🚀
 
-**ZERO TASK** is a programming language project developed by **ZT DEVS**.
+A simple programming language created by **ZT DEVS**
 
-The goal of ZERO TASK is to create a simple, clean, and powerful programming language with its own syntax, compiler, and development environment.
+## Version
 
-## 👨‍💻 Team
+`v0.0.2`
 
-**ZT DEVS**
+---
 
-Founder:
-**Ermia Naeimi**
+# About
 
-## 📌 Project Information
+ZERO TASK is a simple programming language with its own syntax.
 
-* Name: ZERO TASK
-* Extension: `.zt`
-* Version: `v0.0.1`
-* Status: Early Development
+The goal of ZERO TASK is to make programming simple and readable.
 
-## 📂 Project Structure
+---
+
+# Syntax
+
+## Output
+
+Use `say()` to print text:
+
+```zt
+say("Hello World")
+```
+
+Output:
+
+```text
+Hello World
+```
+
+---
+
+## Variables
+
+Create variables directly:
+
+```zt
+age = 14
+name = "Ali"
+```
+
+---
+
+## Input
+
+Get input from the user:
+
+```zt
+name = input
+```
+
+or for numbers:
+
+```zt
+age = input()
+```
+
+When running, ZERO TASK shows:
+
+```text
+>>>
+```
+
+---
+
+## IF
+
+Conditions do not use parentheses.
+
+Example:
+
+```zt
+if age > 13 {
+- say("OK")
+}
+```
+
+---
+
+## ELSE
+
+Example:
+
+```zt
+if age > 18 {
+- say("Adult")
+}
+else {
+- say("Kid")
+}
+```
+
+---
+
+# Block System
+
+ZERO TASK uses `{ }` for blocks.
+
+`-` is used for code depth.
+
+Example:
+
+```zt
+if a > 5 {
+- if a < 8 {
+-- say("yes")
+}
+}
+```
+
+---
+
+# Project Structure
 
 ```
 ZERO-TASK
-│
-├── README.md
+
 ├── compiler.py
 ├── main.zt
-└── output.py
+├── output.py
+└── README.md
 ```
 
-## ✨ Features
+---
 
-* Custom programming language syntax
-* Personal compiler development
-* Simple and beginner-friendly design
-* Continuous improvement
+# Created By
 
-## ▶️ Example
+**ZT DEVS**
 
-Example ZERO TASK file:
+Project:
 
-```zt
-print("Hello World")
-```
+**ZERO TASK**
 
-## 🛠 Development
+---
 
-ZERO TASK is currently under active development.
+Status:
 
-Future plans:
-
-* Better compiler
-* More language features
-* Improved syntax
-* Documentation
-* Development tools
-
-## 📜 License
-
-This project is created by ZT DEVS.
-
-© 2026 ZT DEVS
+Building... 🚧
